@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mise-a-disposition-chauffeur-paris.fr/sitemap.xml
